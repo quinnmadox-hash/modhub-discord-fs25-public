@@ -754,6 +754,8 @@
     "376065",
     "376132",
     "376137",
+    "376138",
+    "376139",
     "376143",
     "376150",
     "376151",
@@ -4577,6 +4579,16 @@
     "376137": {
       "last_marker": "",
       "title": "Easy Delimbing",
+      "version": "1.0.0.0"
+    },
+    "376138": {
+      "last_marker": "NEW",
+      "title": "Forigo Roteritalia DF6 Pack",
+      "version": "1.0.0.0"
+    },
+    "376139": {
+      "last_marker": "NEW",
+      "title": "Forigo Roteritalia DF6 Pack Additional Features",
       "version": "1.0.0.0"
     },
     "376143": {
