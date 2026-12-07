@@ -121,6 +121,7 @@
     "323208",
     "324182",
     "324469",
+    "324487",
     "324580",
     "324842",
     "325337",
@@ -186,6 +187,7 @@
     "340224",
     "340411",
     "340665",
+    "340838",
     "341045",
     "341259",
     "341747",
@@ -209,6 +211,7 @@
     "344736",
     "344811",
     "344814",
+    "344901",
     "345921",
     "345970",
     "345974",
@@ -294,6 +297,7 @@
     "359436",
     "359455",
     "359627",
+    "359721",
     "359767",
     "360044",
     "360158",
@@ -337,6 +341,7 @@
     "364299",
     "364383",
     "364457",
+    "364584",
     "364769",
     "364982",
     "365156",
@@ -384,6 +389,7 @@
     "368559",
     "368560",
     "368619",
+    "368653",
     "368672",
     "368692",
     "368798",
@@ -641,6 +647,7 @@
     "374194",
     "374198",
     "374214",
+    "374219",
     "374222",
     "374224",
     "374240",
@@ -712,6 +719,7 @@
     "375113",
     "375151",
     "375158",
+    "375161",
     "375170",
     "375184",
     "375201",
@@ -845,6 +853,7 @@
     "376790",
     "376799",
     "376806",
+    "376840",
     "376841",
     "376849",
     "376861",
@@ -881,6 +890,7 @@
     "377323",
     "377342",
     "377354",
+    "377355",
     "377408",
     "377431",
     "377438",
@@ -935,6 +945,7 @@
     "378347",
     "378372",
     "378382",
+    "378386",
     "378400",
     "378421",
     "378494",
@@ -943,10 +954,14 @@
     "378611",
     "378658",
     "378696",
+    "378748",
     "378750",
     "378753",
+    "378760",
     "378765",
     "378823",
+    "378897",
+    "378900",
     "378923",
     "378961",
     "379004",
@@ -963,7 +978,8 @@
     "381195",
     "381875",
     "382502",
-    "382577"
+    "382577",
+    "383212"
   ],
   "mods": {
     "303268": {
@@ -1026,7 +1042,7 @@
       "version": "1.5.0.1"
     },
     "305264": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Shed With Garage",
       "version": "1.0.0.3"
     },
@@ -1158,7 +1174,7 @@
       "version": "2.1.0.0"
     },
     "309011": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Skoda Kodiaq",
       "version": "1.0.0.4"
     },
@@ -1480,7 +1496,7 @@
       "version": "1.1.0.0"
     },
     "318526": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "VOLVO F Series",
       "version": "1.2.0.0"
     },
@@ -1551,6 +1567,11 @@
       "last_marker": "",
       "title": "Raspberry Productions",
       "version": "1.0.0.5"
+    },
+    "324487": {
+      "last_marker": "UPDATE",
+      "title": "Easy Development Controls",
+      "version": "1.2.0.1"
     },
     "324580": {
       "last_marker": "",
@@ -1865,6 +1886,11 @@
       "title": "Attach Implements Manually",
       "version": "1.0.1.0"
     },
+    "340838": {
+      "last_marker": "UPDATE",
+      "title": "Sonny Farm",
+      "version": "1.0.0.2"
+    },
     "341045": {
       "last_marker": "",
       "title": "Keno City",
@@ -1925,9 +1951,9 @@
       "version": "1.1.0.1"
     },
     "343328": {
-      "last_marker": "",
+      "last_marker": "UPDATE",
       "title": "The Pichonnière Valley",
-      "version": "1.1.0.2"
+      "version": "1.1.0.3"
     },
     "343366": {
       "last_marker": "",
@@ -1978,6 +2004,11 @@
       "title": "Tornado Physics",
       "version": "4.0.0.0"
     },
+    "344901": {
+      "last_marker": "UPDATE",
+      "title": "Courseplay GPS Extension",
+      "version": "1.0.3.0"
+    },
     "345921": {
       "last_marker": "UPDATE",
       "title": "Mercedes Benz Trucks Logistic Vehicle",
@@ -2023,7 +2054,7 @@
       "version": "1.1.0.0"
     },
     "347169": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Small Pasture For Cows, Horses, And Sheep",
       "version": "1.4.0.0"
     },
@@ -2062,7 +2093,7 @@
       "version": "1.1.2.0"
     },
     "349886": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Camara Stainless Tipping Trailer Pack",
       "version": "1.6.0.0"
     },
@@ -2072,7 +2103,7 @@
       "version": "1.0.0.5"
     },
     "350181": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "MAN TGS TG3 Semi Trucks",
       "version": "1.0.0.3"
     },
@@ -2082,7 +2113,7 @@
       "version": "1.1.0.1"
     },
     "350978": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Steel Road Plates",
       "version": "2.0.0.0"
     },
@@ -2391,6 +2422,11 @@
       "title": "Oxbo AT5104 LNMS",
       "version": "1.0.0.1"
     },
+    "359721": {
+      "last_marker": "UPDATE",
+      "title": "Sprucewood Farmstead",
+      "version": "1.0.0.1"
+    },
     "359767": {
       "last_marker": "",
       "title": "GDR Grain Hall",
@@ -2601,6 +2637,11 @@
       "title": "Livestock Visibility",
       "version": "1.0.1.0"
     },
+    "364584": {
+      "last_marker": "NEW",
+      "title": "FSCore - Rural Life Simulation",
+      "version": "1.0.0.0"
+    },
     "364769": {
       "last_marker": "",
       "title": "The Rural Farmlands Of Ohio",
@@ -2665,7 +2706,7 @@
       "version": "1.4.0.0"
     },
     "366328": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Maupu TDM 24T",
       "version": "2.0.0.0"
     },
@@ -2777,7 +2818,7 @@
       "version": "1.1.0.0"
     },
     "367713": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "TSP-14",
       "version": "1.0.0.1"
     },
@@ -2830,6 +2871,11 @@
       "last_marker": "UPDATE",
       "title": "Tatra Phoenix Agro 4x4",
       "version": "1.0.0.1"
+    },
+    "368653": {
+      "last_marker": "NEW",
+      "title": "Kuhn GA 4731",
+      "version": "1.0.0.0"
     },
     "368672": {
       "last_marker": "UPDATE",
@@ -3151,7 +3197,7 @@
       "version": "1.0.0.0"
     },
     "371428": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Grain Mill",
       "version": "1.0.0.0"
     },
@@ -3321,7 +3367,7 @@
       "version": "1.0.0.1"
     },
     "372022": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Small Coal Extractor",
       "version": "1.0.0.3"
     },
@@ -3364,7 +3410,7 @@
       "version": "1.0.2.0"
     },
     "372203": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Unload And Deliver",
       "version": "1.0.0.0"
     },
@@ -3422,7 +3468,7 @@
       "version": "1.0.0.0"
     },
     "372443": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Cold Storage",
       "version": "1.0.0.1"
     },
@@ -3491,7 +3537,7 @@
       "version": "1.0.0.0"
     },
     "372742": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Greenhouse Modular",
       "version": "1.0.0.1"
     },
@@ -4079,6 +4125,11 @@
       "title": "Bale Twine Jubilat Tytan 500",
       "version": "1.0.0.0"
     },
+    "374219": {
+      "last_marker": "NEW",
+      "title": "Lizard 900kg Weight",
+      "version": "1.0.0.0"
+    },
     "374222": {
       "last_marker": "",
       "title": "Advanced Leasing System",
@@ -4183,7 +4234,7 @@
       "version": "1.0.0.0"
     },
     "374455": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Amaquel CGA 12000",
       "version": "1.0.0.0"
     },
@@ -4427,6 +4478,11 @@
     "375158": {
       "last_marker": "",
       "title": "Farm Product Factory",
+      "version": "1.0.0.0"
+    },
+    "375161": {
+      "last_marker": "NEW",
+      "title": "Arrozeira Border",
       "version": "1.0.0.0"
     },
     "375170": {
@@ -4893,9 +4949,9 @@
       "version": "1.0.0.0"
     },
     "376311": {
-      "last_marker": "",
+      "last_marker": "UPDATE",
       "title": "Agri-Drone S-Series",
-      "version": "1.0.0.0"
+      "version": "1.1.0.0"
     },
     "376312": {
       "last_marker": "",
@@ -4953,7 +5009,7 @@
       "version": "1.0.0.0"
     },
     "376383": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Multi Greenhouse Pack",
       "version": "1.0.0.2"
     },
@@ -5092,6 +5148,11 @@
       "title": "Saphir MGS 300",
       "version": "1.0.0.0"
     },
+    "376840": {
+      "last_marker": "NEW",
+      "title": "DIKO_4 Trailer",
+      "version": "1.0.0.0"
+    },
     "376841": {
       "last_marker": "",
       "title": "Local Market Events",
@@ -5163,9 +5224,9 @@
       "version": "1.0.0.0"
     },
     "376964": {
-      "last_marker": "",
+      "last_marker": "UPDATE",
       "title": "PnH Flow Control",
-      "version": "1.0.0.0"
+      "version": "1.0.0.1"
     },
     "376974": {
       "last_marker": "",
@@ -5272,6 +5333,11 @@
       "title": "Inside Cab Character Visible",
       "version": "1.0.0.0"
     },
+    "377355": {
+      "last_marker": "NEW",
+      "title": "Selendra Map",
+      "version": "1.0.0.0"
+    },
     "377408": {
       "last_marker": "",
       "title": "Chicken Coop Nova Estancia",
@@ -5363,12 +5429,12 @@
       "version": "1.0.0.0"
     },
     "377578": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Garage Workshop",
       "version": "1.0.0.0"
     },
     "377581": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Admin Shop Prices",
       "version": "1.1.0.0"
     },
@@ -5433,7 +5499,7 @@
       "version": "1.0.0.0"
     },
     "377790": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "UNIA ARES XL",
       "version": "1.0.0.0"
     },
@@ -5488,7 +5554,7 @@
       "version": "1.0.0.0"
     },
     "378112": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "ToggleHUD Advanced",
       "version": "1.0.0.0"
     },
@@ -5542,6 +5608,11 @@
       "title": "Winch Unlimited Trees",
       "version": "1.0.0.0"
     },
+    "378386": {
+      "last_marker": "NEW",
+      "title": "Volvo FH16 Trucks Pack",
+      "version": "1.0.0.0"
+    },
     "378400": {
       "last_marker": "",
       "title": "SiloPilot",
@@ -5553,9 +5624,9 @@
       "version": "1.0.0.0"
     },
     "378494": {
-      "last_marker": "",
+      "last_marker": "UPDATE",
       "title": "John Deere 7810 2WD",
-      "version": "1.0.0.0"
+      "version": "1.0.0.1"
     },
     "378555": {
       "last_marker": "",
@@ -5568,9 +5639,9 @@
       "version": "1.0.0.1"
     },
     "378611": {
-      "last_marker": "NEW",
+      "last_marker": "UPDATE",
       "title": "Brantner Power Push 34090 Plus",
-      "version": "1.0.0.0"
+      "version": "1.0.0.1"
     },
     "378658": {
       "last_marker": "",
@@ -5582,6 +5653,11 @@
       "title": "RC World",
       "version": "1.1.0.0"
     },
+    "378748": {
+      "last_marker": "NEW",
+      "title": "New Holland T6140/6160 2WD",
+      "version": "1.0.0.0"
+    },
     "378750": {
       "last_marker": "NEW",
       "title": "FNT Livemap",
@@ -5592,14 +5668,29 @@
       "title": "LPG54 Chicken Coop",
       "version": "1.0.0.0"
     },
-    "378765": {
+    "378760": {
       "last_marker": "NEW",
+      "title": "Manure Storage Pack",
+      "version": "1.0.0.0"
+    },
+    "378765": {
+      "last_marker": "",
       "title": "Orenge Bale Spike",
       "version": "1.0.0.0"
     },
     "378823": {
       "last_marker": "",
       "title": "Demco 22 Series Grain Carts",
+      "version": "1.0.0.0"
+    },
+    "378897": {
+      "last_marker": "NEW",
+      "title": "John Deere Model H Fertilizer Spreader",
+      "version": "1.0.0.0"
+    },
+    "378900": {
+      "last_marker": "NEW",
+      "title": "Garden Gazebo",
       "version": "1.0.0.0"
     },
     "378923": {
@@ -5685,6 +5776,11 @@
     "382577": {
       "last_marker": "NEW",
       "title": "Real Seeders",
+      "version": "1.0.0.0"
+    },
+    "383212": {
+      "last_marker": "NEW",
+      "title": "Head Tracking Walking",
       "version": "1.0.0.0"
     }
   }
