@@ -64,6 +64,7 @@
     "311546",
     "311560",
     "311726",
+    "311740",
     "311803",
     "311805",
     "311930",
@@ -1304,6 +1305,11 @@
       "last_marker": "",
       "title": "Corn Oil Mill",
       "version": "1.0.0.1"
+    },
+    "311740": {
+      "last_marker": "UPDATE",
+      "title": "Additional Filltypes",
+      "version": "1.1.2.1"
     },
     "311803": {
       "title": "ZJV-F-3.2",
