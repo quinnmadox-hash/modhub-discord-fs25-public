@@ -21,6 +21,7 @@
     "305810",
     "306013",
     "306056",
+    "306117",
     "306289",
     "306765",
     "306853",
@@ -344,6 +345,7 @@
     "364161",
     "364299",
     "364383",
+    "364401",
     "364457",
     "364536",
     "364584",
@@ -433,6 +435,7 @@
     "370425",
     "370461",
     "370463",
+    "370484",
     "370585",
     "370593",
     "370596",
@@ -904,9 +907,11 @@
     "377431",
     "377438",
     "377446",
+    "377449",
     "377453",
     "377457",
     "377471",
+    "377474",
     "377505",
     "377507",
     "377519",
@@ -979,11 +984,16 @@
     "379021",
     "379052",
     "379115",
+    "379214",
     "379235",
     "379372",
     "379492",
     "379508",
     "379667",
+    "379986",
+    "379987",
+    "379997",
+    "380027",
     "380087",
     "380142",
     "380260",
@@ -995,7 +1005,8 @@
     "382319",
     "382502",
     "382577",
-    "383212"
+    "383212",
+    "383794"
   ],
   "mods": {
     "303268": {
@@ -1095,6 +1106,11 @@
     "306056": {
       "last_marker": "",
       "title": "Strautmann Tera-Vitesse CFS 4601 DO",
+      "version": "1.1.0.0"
+    },
+    "306117": {
+      "last_marker": "",
+      "title": "Deko Accessories XXL",
       "version": "1.1.0.0"
     },
     "306289": {
@@ -2380,9 +2396,9 @@
       "version": "1.0.0.4"
     },
     "357332": {
-      "last_marker": "",
+      "last_marker": "UPDATE",
       "title": "Forest Hills",
-      "version": "2.0.0.0"
+      "version": "2.0.0.1"
     },
     "357505": {
       "last_marker": "",
@@ -2666,6 +2682,11 @@
     "364383": {
       "last_marker": "",
       "title": "Large Machine Hall",
+      "version": "1.1.0.0"
+    },
+    "364401": {
+      "last_marker": "UPDATE",
+      "title": "BILK",
       "version": "1.1.0.0"
     },
     "364457": {
@@ -3047,9 +3068,9 @@
       "version": "1.0.1.1"
     },
     "370094": {
-      "last_marker": "",
+      "last_marker": "UPDATE",
       "title": "Central Pennsylvania Farming",
-      "version": "1.0.0.3"
+      "version": "1.0.1.0"
     },
     "370142": {
       "last_marker": "UPDATE",
@@ -3103,6 +3124,11 @@
     "370463": {
       "last_marker": "",
       "title": "Animal Storage Overview",
+      "version": "1.0.0.0"
+    },
+    "370484": {
+      "last_marker": "NEW",
+      "title": "Maxi 13004",
       "version": "1.0.0.0"
     },
     "370585": {
@@ -5190,9 +5216,9 @@
       "version": "1.0.0.1"
     },
     "376799": {
-      "last_marker": "",
+      "last_marker": "UPDATE",
       "title": "Buckeye Ridge",
-      "version": "1.0.0.0"
+      "version": "1.0.0.1"
     },
     "376806": {
       "last_marker": "",
@@ -5419,6 +5445,11 @@
       "title": "Vicon Fanex 1124",
       "version": "1.0.0.0"
     },
+    "377449": {
+      "last_marker": "NEW",
+      "title": "Rustic Barn Pack",
+      "version": "1.0.0.0"
+    },
     "377453": {
       "last_marker": "",
       "title": "Tedder Optimisation Package",
@@ -5432,6 +5463,11 @@
     "377471": {
       "last_marker": "",
       "title": "WaterBox Southern Brazil",
+      "version": "1.0.0.0"
+    },
+    "377474": {
+      "last_marker": "NEW",
+      "title": "Farming In Indiana Sheds Pack",
       "version": "1.0.0.0"
     },
     "377505": {
@@ -5794,6 +5830,11 @@
       "title": "Case A8800MR Extra",
       "version": "1.0.0.0"
     },
+    "379214": {
+      "last_marker": "NEW",
+      "title": "Hide Minimap Field Numbers",
+      "version": "1.0.0.0"
+    },
     "379235": {
       "last_marker": "NEW",
       "title": "Silo Helper",
@@ -5817,6 +5858,26 @@
     "379667": {
       "last_marker": "NEW",
       "title": "Lizard Splitt 20",
+      "version": "1.0.0.0"
+    },
+    "379986": {
+      "last_marker": "NEW",
+      "title": "Fornier FP10",
+      "version": "1.0.0.0"
+    },
+    "379987": {
+      "last_marker": "NEW",
+      "title": "Lizard FP10",
+      "version": "1.0.0.0"
+    },
+    "379997": {
+      "last_marker": "NEW",
+      "title": "Tank Containers",
+      "version": "1.0.0.0"
+    },
+    "380027": {
+      "last_marker": "NEW",
+      "title": "Elmers Mother Bins 150T",
       "version": "1.0.0.0"
     },
     "380087": {
@@ -5877,6 +5938,11 @@
     "383212": {
       "last_marker": "NEW",
       "title": "Head Tracking Walking",
+      "version": "1.0.0.0"
+    },
+    "383794": {
+      "last_marker": "NEW",
+      "title": "Swiss Future Farm",
       "version": "1.0.0.0"
     }
   }
