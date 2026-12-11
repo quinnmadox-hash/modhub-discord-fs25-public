@@ -128,6 +128,7 @@
     "324487",
     "324580",
     "324842",
+    "324879",
     "325337",
     "325712",
     "326441",
@@ -188,6 +189,7 @@
     "339232",
     "339263",
     "339475",
+    "339574",
     "340224",
     "340411",
     "340665",
@@ -274,6 +276,7 @@
     "355345",
     "355717",
     "355755",
+    "355814",
     "355852",
     "355980",
     "355997",
@@ -359,6 +362,7 @@
     "365656",
     "365658",
     "365898",
+    "365901",
     "365957",
     "366058",
     "366174",
@@ -386,6 +390,7 @@
     "367607",
     "367614",
     "367713",
+    "367714",
     "367754",
     "368021",
     "368051",
@@ -683,6 +688,7 @@
     "374477",
     "374481",
     "374500",
+    "374507",
     "374527",
     "374529",
     "374533",
@@ -892,6 +898,7 @@
     "377150",
     "377160",
     "377166",
+    "377186",
     "377199",
     "377203",
     "377243",
@@ -912,6 +919,7 @@
     "377457",
     "377471",
     "377474",
+    "377497",
     "377505",
     "377507",
     "377519",
@@ -934,15 +942,18 @@
     "377704",
     "377705",
     "377721",
+    "377733",
     "377743",
     "377748",
     "377758",
     "377790",
+    "377817",
     "377821",
     "377841",
     "377861",
     "377904",
     "377918",
+    "377946",
     "378044",
     "378070",
     "378087",
@@ -950,6 +961,7 @@
     "378100",
     "378104",
     "378112",
+    "378116",
     "378149",
     "378168",
     "378178",
@@ -988,6 +1000,7 @@
     "379235",
     "379372",
     "379492",
+    "379499",
     "379508",
     "379667",
     "379986",
@@ -1005,6 +1018,8 @@
     "382319",
     "382502",
     "382577",
+    "382725",
+    "382885",
     "383212",
     "383794"
   ],
@@ -1196,7 +1211,7 @@
       "version": "1.1.0.0"
     },
     "308787": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Lizard 379",
       "version": "1.4.0.0"
     },
@@ -1630,6 +1645,11 @@
       "title": "Fendt 300 Vario Series",
       "version": "1.1.0.0"
     },
+    "324879": {
+      "last_marker": "UPDATE",
+      "title": "Bugnot MANIPIC XL",
+      "version": "1.0.0.1"
+    },
     "325337": {
       "last_marker": "",
       "title": "Rolmako U665 PowerDisc",
@@ -1869,7 +1889,7 @@
       "version": "1.0.0.1"
     },
     "337331": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Tillamook OR",
       "version": "1.0.0.2"
     },
@@ -1918,6 +1938,11 @@
       "last_marker": "",
       "title": "Net Worth Tracker",
       "version": "1.1.0.3"
+    },
+    "339574": {
+      "last_marker": "NEW",
+      "title": "Väderstad Tempo L16 BD",
+      "version": "1.0.0.0"
     },
     "340224": {
       "title": "Polish Silage Silo",
@@ -2238,7 +2263,7 @@
       "version": "1.0.0.1"
     },
     "353387": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "The Combes",
       "version": "1.0.0.2"
     },
@@ -2336,6 +2361,11 @@
     "355755": {
       "last_marker": "",
       "title": "Storage For Stones, Woodchips And Manure",
+      "version": "1.1.0.0"
+    },
+    "355814": {
+      "last_marker": "UPDATE",
+      "title": "Ballam Road Dairy Farming",
       "version": "1.1.0.0"
     },
     "355852": {
@@ -2591,9 +2621,9 @@
       "version": "2.0.0.0"
     },
     "362556": {
-      "last_marker": "",
+      "last_marker": "UPDATE",
       "title": "Minimap Plus",
-      "version": "1.0.2.0"
+      "version": "1.1.0.0"
     },
     "362626": {
       "last_marker": "",
@@ -2752,6 +2782,11 @@
       "title": "Improved Controls Menu",
       "version": "1.0.0.2"
     },
+    "365901": {
+      "last_marker": "UPDATE",
+      "title": "Deppenhausen",
+      "version": "1.0.1.2"
+    },
     "365957": {
       "last_marker": "UPDATE",
       "title": "Manitou MTL 635/737",
@@ -2881,6 +2916,11 @@
     },
     "367713": {
       "last_marker": "",
+      "title": "TSP-14",
+      "version": "1.0.0.1"
+    },
+    "367714": {
+      "last_marker": "UPDATE",
       "title": "TSP-14",
       "version": "1.0.0.1"
     },
@@ -3366,7 +3406,7 @@
       "version": "1.0.0.1"
     },
     "371821": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Grimme Pack",
       "version": "1.0.0.1"
     },
@@ -4330,6 +4370,11 @@
       "title": "CaseIH PumaCVX 2WD",
       "version": "1.0.0.0"
     },
+    "374507": {
+      "last_marker": "NEW",
+      "title": "Anti-AFK",
+      "version": "1.0.0.0"
+    },
     "374527": {
       "last_marker": "NEW",
       "title": "Oil Plant",
@@ -4351,7 +4396,7 @@
       "version": "1.0.0.0"
     },
     "374548": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Baltic Sea: Hohenwiek",
       "version": "1.0.0.1"
     },
@@ -4454,7 +4499,7 @@
       "version": "1.0.0.0"
     },
     "374868": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Steyr Profi CVT",
       "version": "1.0.0.0"
     },
@@ -4528,7 +4573,7 @@
       "version": "1.0.0.0"
     },
     "375042": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Fertilize Converter Pack",
       "version": "1.0.0.3"
     },
@@ -4668,7 +4713,7 @@
       "version": "1.0.0.0"
     },
     "375382": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "John Deere 3046R Pack",
       "version": "1.0.0.0"
     },
@@ -5116,7 +5161,7 @@
       "version": "1.0.0.0"
     },
     "376436": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "CLAAS EVION Pack",
       "version": "1.0.0.0"
     },
@@ -5331,7 +5376,7 @@
       "version": "1.0.0.0"
     },
     "377075": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Hobo Highrise",
       "version": "1.0.0.0"
     },
@@ -5366,12 +5411,17 @@
       "version": "1.0.0.0"
     },
     "377166": {
-      "last_marker": "",
+      "last_marker": "UPDATE",
       "title": "Chopped Corn Flow",
+      "version": "1.0.0.1"
+    },
+    "377186": {
+      "last_marker": "NEW",
+      "title": "Vehicle Triggered Gates",
       "version": "1.0.0.0"
     },
     "377199": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Silo Dialog Plus",
       "version": "1.0.0.0"
     },
@@ -5470,6 +5520,11 @@
       "title": "Farming In Indiana Sheds Pack",
       "version": "1.0.0.0"
     },
+    "377497": {
+      "last_marker": "NEW",
+      "title": "Farming In Indiana Garage Pack",
+      "version": "1.0.0.0"
+    },
     "377505": {
       "last_marker": "",
       "title": "Shed 12X6",
@@ -5536,7 +5591,7 @@
       "version": "1.1.0.0"
     },
     "377582": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Steyr Terrus CVT",
       "version": "1.0.0.0"
     },
@@ -5580,8 +5635,13 @@
       "title": "Hand Tool Drop",
       "version": "1.1.0.0"
     },
-    "377743": {
+    "377733": {
       "last_marker": "NEW",
+      "title": "Ford 5000",
+      "version": "1.0.0.0"
+    },
+    "377743": {
+      "last_marker": "",
       "title": "Corner Shed",
       "version": "1.0.0.0"
     },
@@ -5600,8 +5660,13 @@
       "title": "UNIA ARES XL",
       "version": "1.0.0.0"
     },
+    "377817": {
+      "last_marker": "NEW",
+      "title": "Athens 55",
+      "version": "1.0.0.0"
+    },
     "377821": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Lizard 55",
       "version": "1.0.0.1"
     },
@@ -5623,6 +5688,11 @@
     "377918": {
       "last_marker": "",
       "title": "Man TGS 18.500",
+      "version": "1.0.0.0"
+    },
+    "377946": {
+      "last_marker": "NEW",
+      "title": "BigBaler 1290 Plus",
       "version": "1.0.0.0"
     },
     "378044": {
@@ -5660,6 +5730,11 @@
       "title": "ToggleHUD Advanced",
       "version": "1.0.0.0"
     },
+    "378116": {
+      "last_marker": "NEW",
+      "title": "Scania Trucks Pack",
+      "version": "1.0.0.0"
+    },
     "378149": {
       "last_marker": "",
       "title": "Selfbuilt Farm Trailers",
@@ -5671,7 +5746,7 @@
       "version": "1.0.0.0"
     },
     "378178": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Brick Shed Pack",
       "version": "1.0.0.0"
     },
@@ -5686,7 +5761,7 @@
       "version": "1.0.0.0"
     },
     "378277": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Orkel Splitt 20",
       "version": "1.0.0.0"
     },
@@ -5766,7 +5841,7 @@
       "version": "1.0.1.0"
     },
     "378753": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "LPG54 Chicken Coop",
       "version": "1.0.0.0"
     },
@@ -5811,7 +5886,7 @@
       "version": "1.0.0.0"
     },
     "379004": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Bayerische Pflugfabrik 3-406",
       "version": "1.0.0.0"
     },
@@ -5846,8 +5921,13 @@
       "version": "1.0.0.0"
     },
     "379492": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Lizard KR85",
+      "version": "1.0.0.0"
+    },
+    "379499": {
+      "last_marker": "NEW",
+      "title": "Deadwood Contract Finder",
       "version": "1.0.0.0"
     },
     "379508": {
@@ -5856,7 +5936,7 @@
       "version": "1.0.0.0"
     },
     "379667": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Lizard Splitt 20",
       "version": "1.0.0.0"
     },
@@ -5916,7 +5996,7 @@
       "version": "1.0.0.0"
     },
     "381875": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Niederbeck Map",
       "version": "1.0.0.1"
     },
@@ -5931,8 +6011,18 @@
       "version": "1.0.0.0"
     },
     "382577": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Real Seeders",
+      "version": "1.0.0.0"
+    },
+    "382725": {
+      "last_marker": "",
+      "title": "Lizard 185/80 R14C Wheels",
+      "version": "1.0.0.0"
+    },
+    "382885": {
+      "last_marker": "NEW",
+      "title": "Pack Modulo Bonnel",
       "version": "1.0.0.0"
     },
     "383212": {
