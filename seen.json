@@ -950,6 +950,7 @@
     "377483",
     "377496",
     "377497",
+    "377498",
     "377505",
     "377507",
     "377519",
@@ -1728,7 +1729,7 @@
       "version": "1.1.0.0"
     },
     "324879": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Bugnot MANIPIC XL",
       "version": "1.0.0.1"
     },
@@ -2032,7 +2033,7 @@
       "version": "1.1.0.3"
     },
     "339574": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Väderstad Tempo L16 BD",
       "version": "1.0.0.0"
     },
@@ -2461,7 +2462,7 @@
       "version": "1.1.0.0"
     },
     "355814": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Ballam Road Dairy Farming",
       "version": "1.1.0.0"
     },
@@ -2738,7 +2739,7 @@
       "version": "2.0.0.0"
     },
     "362556": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Minimap Plus",
       "version": "1.1.0.0"
     },
@@ -2905,7 +2906,7 @@
       "version": "1.0.0.2"
     },
     "365901": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Deppenhausen",
       "version": "1.0.1.2"
     },
@@ -3042,7 +3043,7 @@
       "version": "1.0.0.1"
     },
     "367714": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "TSP-14",
       "version": "1.0.0.1"
     },
@@ -4513,7 +4514,7 @@
       "version": "1.0.0.0"
     },
     "374507": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Anti-AFK",
       "version": "1.0.0.0"
     },
@@ -5583,7 +5584,7 @@
       "version": "1.0.0.0"
     },
     "377166": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Chopped Corn Flow",
       "version": "1.0.0.1"
     },
@@ -5593,7 +5594,7 @@
       "version": "1.0.0.0"
     },
     "377186": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Vehicle Triggered Gates",
       "version": "1.0.0.0"
     },
@@ -5743,8 +5744,13 @@
       "version": "1.0.0.0"
     },
     "377497": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Farming In Indiana Garage Pack",
+      "version": "1.0.0.0"
+    },
+    "377498": {
+      "last_marker": "NEW",
+      "title": "Farming In Indiana",
       "version": "1.0.0.0"
     },
     "377505": {
@@ -5863,7 +5869,7 @@
       "version": "1.1.0.0"
     },
     "377733": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Ford 5000",
       "version": "1.0.0.0"
     },
@@ -5898,7 +5904,7 @@
       "version": "1.0.0.0"
     },
     "377817": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Athens 55",
       "version": "1.0.0.0"
     },
@@ -5928,7 +5934,7 @@
       "version": "1.0.0.0"
     },
     "377946": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "BigBaler 1290 Plus",
       "version": "1.0.0.0"
     },
@@ -5978,7 +5984,7 @@
       "version": "1.0.0.0"
     },
     "378116": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Scania Trucks Pack",
       "version": "1.0.0.0"
     },
@@ -6248,7 +6254,7 @@
       "version": "1.0.0.0"
     },
     "379499": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Deadwood Contract Finder",
       "version": "1.0.0.0"
     },
@@ -6418,7 +6424,7 @@
       "version": "1.0.0.0"
     },
     "382885": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Pack Modulo Bonnel",
       "version": "1.0.0.0"
     },
