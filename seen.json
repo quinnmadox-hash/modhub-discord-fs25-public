@@ -1227,7 +1227,7 @@
       "version": "1.0.0.2"
     },
     "307135": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "SIP Favorit 254",
       "version": "1.1.0.0"
     },
@@ -1901,7 +1901,7 @@
       "version": "1.0.0.1"
     },
     "334023": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "AGCO BalerPack",
       "version": "1.0.2.0"
     },
@@ -2544,7 +2544,7 @@
       "version": "1.0.0.4"
     },
     "358214": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Zetor Crystal 16045",
       "version": "1.0.0.1"
     },
@@ -2608,7 +2608,7 @@
       "version": "1.0.0.1"
     },
     "359663": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "American Cow Stable",
       "version": "1.0.0.1"
     },
@@ -3295,7 +3295,7 @@
       "version": "1.0.0.0"
     },
     "370484": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Maxi 13004",
       "version": "1.0.1.0"
     },
@@ -4317,7 +4317,7 @@
       "version": "1.0.0.0"
     },
     "374125": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "JCB Series III Agri Loadall",
       "version": "1.0.0.2"
     },
@@ -4449,7 +4449,7 @@
       "version": "1.0.0.0"
     },
     "374372": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Country Life",
       "version": "1.0.0.0"
     },
@@ -4986,7 +4986,7 @@
       "version": "1.0.0.1"
     },
     "375708": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Organic Subsidies",
       "version": "1.0.0.0"
     },
@@ -5379,7 +5379,7 @@
       "version": "1.0.0.1"
     },
     "376665": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Lizard FB Tipping Trailer Pack",
       "version": "1.0.0.0"
     },
@@ -5629,7 +5629,7 @@
       "version": "1.0.0.0"
     },
     "377299": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Valtra BC 8800",
       "version": "1.0.0.0"
     },
@@ -5669,17 +5669,17 @@
       "version": "1.0.0.0"
     },
     "377380": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Fendt 700 Vario",
       "version": "1.0.0.0"
     },
     "377393": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "L200 Triton 2015",
       "version": "1.0.0.0"
     },
     "377405": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Mitsubishi L200 Triton 2015",
       "version": "1.0.0.0"
     },
@@ -5944,7 +5944,7 @@
       "version": "1.0.0.0"
     },
     "378060": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Brazilian Sawmill",
       "version": "1.0.0.0"
     },
@@ -5989,7 +5989,7 @@
       "version": "1.0.0.0"
     },
     "378125": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "1986 Lizard Custom Pickup Flatbed",
       "version": "1.0.0.0"
     },
@@ -6009,7 +6009,7 @@
       "version": "1.0.0.0"
     },
     "378263": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Realistic Animal Birth",
       "version": "1.0.0.0"
     },
@@ -6099,12 +6099,12 @@
       "version": "1.1.0.0"
     },
     "378701": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Arnarok 2022",
       "version": "1.0.0.0"
     },
     "378702": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Volkswagen Amarok 2022",
       "version": "1.0.0.0"
     },
@@ -6184,7 +6184,7 @@
       "version": "1.0.0.0"
     },
     "379035": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Fliegl Silage Fork Pack",
       "version": "1.0.0.0"
     },
@@ -6199,7 +6199,7 @@
       "version": "1.0.0.0"
     },
     "379125": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "CLAAS Lexion 700 US Series",
       "version": "1.0.0.0"
     },
@@ -6219,7 +6219,7 @@
       "version": "1.0.0.0"
     },
     "379289": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Pöttinger NOVACAT V 10000 CF",
       "version": "1.0.0.0"
     },
@@ -6239,7 +6239,7 @@
       "version": "1.0.0.0"
     },
     "379376": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Garage With Cows",
       "version": "1.0.0.0"
     },
@@ -6264,7 +6264,7 @@
       "version": "1.0.0.0"
     },
     "379509": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Motor Sound Configurator",
       "version": "1.0.0.0"
     },
@@ -6284,7 +6284,7 @@
       "version": "1.0.0.0"
     },
     "379807": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Lizard Evolution Pack",
       "version": "1.0.0.0"
     },
@@ -6359,7 +6359,7 @@
       "version": "1.0.0.0"
     },
     "380586": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "FK Machinery Meadow-Field Drag",
       "version": "1.0.0.0"
     },
@@ -6394,7 +6394,7 @@
       "version": "1.0.0.1"
     },
     "382226": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Thievin E300",
       "version": "1.0.0.0"
     },
@@ -6459,7 +6459,7 @@
       "version": "1.1.0.0"
     },
     "384224": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "FK Machinery Accessories Pack",
       "version": "1.0.0.0"
     },
@@ -6469,7 +6469,7 @@
       "version": "1.0.0.0"
     },
     "385037": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Pack Modulo Lizard",
       "version": "1.0.0.0"
     }
