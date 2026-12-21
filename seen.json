@@ -898,6 +898,7 @@
     "376876",
     "376896",
     "376898",
+    "376900",
     "376908",
     "376913",
     "376934",
@@ -997,6 +998,7 @@
     "378100",
     "378104",
     "378112",
+    "378113",
     "378116",
     "378125",
     "378149",
@@ -1013,6 +1015,7 @@
     "378386",
     "378400",
     "378421",
+    "378444",
     "378494",
     "378555",
     "378609",
@@ -1042,8 +1045,10 @@
     "379115",
     "379125",
     "379148",
+    "379155",
     "379214",
     "379235",
+    "379279",
     "379289",
     "379290",
     "379335",
@@ -1051,15 +1056,18 @@
     "379376",
     "379408",
     "379492",
+    "379494",
     "379499",
     "379508",
     "379509",
     "379567",
     "379667",
+    "379669",
     "379732",
     "379807",
     "379810",
     "379811",
+    "379963",
     "379964",
     "379986",
     "379987",
@@ -1067,19 +1075,23 @@
     "380027",
     "380087",
     "380142",
+    "380245",
     "380260",
     "380286",
     "380453",
+    "380458",
     "380553",
     "380567",
     "380586",
     "380804",
     "380824",
     "381195",
+    "381354",
     "381480",
     "381745",
     "381875",
     "382226",
+    "382299",
     "382319",
     "382502",
     "382577",
@@ -1089,12 +1101,18 @@
     "382907",
     "383122",
     "383167",
+    "383211",
     "383212",
+    "383213",
+    "383304",
     "383481",
     "383794",
+    "384003",
     "384224",
+    "384374",
     "384436",
-    "385037"
+    "385037",
+    "385630"
   ],
   "mods": {
     "303268": {
@@ -3922,9 +3940,9 @@
       "version": "1.0.0.3"
     },
     "373178": {
-      "last_marker": "",
+      "last_marker": "UPDATE",
       "title": "Lizard Balefork",
-      "version": "1.0.0.0"
+      "version": "1.1.0.0"
     },
     "373181": {
       "title": "Weight 1500KG",
@@ -5488,6 +5506,11 @@
       "title": "Lizard EV Charger",
       "version": "1.0.0.0"
     },
+    "376900": {
+      "last_marker": "NEW",
+      "title": "Polish ChickenCoop And Pigsty",
+      "version": "1.0.0.0"
+    },
     "376908": {
       "last_marker": "",
       "title": "Mandako L60 Series",
@@ -5983,6 +6006,11 @@
       "title": "ToggleHUD Advanced",
       "version": "1.0.0.0"
     },
+    "378113": {
+      "last_marker": "NEW",
+      "title": "Polish Cowshed With Barn",
+      "version": "1.0.0.0"
+    },
     "378116": {
       "last_marker": "",
       "title": "Scania Trucks Pack",
@@ -6061,6 +6089,11 @@
     "378421": {
       "last_marker": "",
       "title": "Global Combine Automation",
+      "version": "1.0.0.0"
+    },
+    "378444": {
+      "last_marker": "NEW",
+      "title": "Fendt Vario 900 S4",
       "version": "1.0.0.0"
     },
     "378494": {
@@ -6208,6 +6241,11 @@
       "title": "Pig Barn Package Type L203",
       "version": "1.0.0.0"
     },
+    "379155": {
+      "last_marker": "NEW",
+      "title": "Harvester Shed",
+      "version": "1.0.0.0"
+    },
     "379214": {
       "last_marker": "",
       "title": "Hide Minimap Field Numbers",
@@ -6216,6 +6254,11 @@
     "379235": {
       "last_marker": "",
       "title": "Silo Helper",
+      "version": "1.0.0.0"
+    },
+    "379279": {
+      "last_marker": "NEW",
+      "title": "Pickup Service",
       "version": "1.0.0.0"
     },
     "379289": {
@@ -6253,6 +6296,11 @@
       "title": "Lizard KR85",
       "version": "1.0.0.0"
     },
+    "379494": {
+      "last_marker": "NEW",
+      "title": "Wood Load Info",
+      "version": "1.0.0.0"
+    },
     "379499": {
       "last_marker": "",
       "title": "Deadwood Contract Finder",
@@ -6278,6 +6326,11 @@
       "title": "Lizard Splitt 20",
       "version": "1.0.0.0"
     },
+    "379669": {
+      "last_marker": "NEW",
+      "title": "Lease Assist",
+      "version": "1.0.0.0"
+    },
     "379732": {
       "last_marker": "NEW",
       "title": "Slurry Calendar",
@@ -6296,6 +6349,11 @@
     "379811": {
       "last_marker": "NEW",
       "title": "Lizard Small Trailer Pack",
+      "version": "1.0.0.0"
+    },
+    "379963": {
+      "last_marker": "NEW",
+      "title": "Joskin Trailer Pack",
       "version": "1.0.0.0"
     },
     "379964": {
@@ -6333,6 +6391,11 @@
       "title": "Lode King Containers Super-B",
       "version": "1.0.0.0"
     },
+    "380245": {
+      "last_marker": "NEW",
+      "title": "PF Field Tools",
+      "version": "1.0.0.0"
+    },
     "380260": {
       "last_marker": "",
       "title": "Liftable Pallets - Beans & Alpacas",
@@ -6346,6 +6409,11 @@
     "380453": {
       "last_marker": "",
       "title": "Krone EasyCut Pack",
+      "version": "1.0.0.0"
+    },
+    "380458": {
+      "last_marker": "NEW",
+      "title": "Krampe TWK 20 Herkules",
       "version": "1.0.0.0"
     },
     "380553": {
@@ -6378,6 +6446,11 @@
       "title": "Small Sheep Barn With Manure Production",
       "version": "1.0.0.0"
     },
+    "381354": {
+      "last_marker": "NEW",
+      "title": "Direct Select",
+      "version": "1.0.0.0"
+    },
     "381480": {
       "last_marker": "NEW",
       "title": "Alpaca Barns",
@@ -6396,6 +6469,11 @@
     "382226": {
       "last_marker": "",
       "title": "Thievin E300",
+      "version": "1.0.0.0"
+    },
+    "382299": {
+      "last_marker": "NEW",
+      "title": "Realistic Thinking",
       "version": "1.0.0.0"
     },
     "382319": {
@@ -6443,9 +6521,24 @@
       "title": "Smooth Vehicle Lights",
       "version": "1.0.0.0"
     },
+    "383211": {
+      "last_marker": "NEW",
+      "title": "Drive Control",
+      "version": "1.0.0.0"
+    },
     "383212": {
       "last_marker": "",
       "title": "Head Tracking Walking",
+      "version": "1.0.0.0"
+    },
+    "383213": {
+      "last_marker": "NEW",
+      "title": "Tractor Hydraulics Control (THC)",
+      "version": "1.0.0.0"
+    },
+    "383304": {
+      "last_marker": "NEW",
+      "title": "Production Watch",
       "version": "1.0.0.0"
     },
     "383481": {
@@ -6458,9 +6551,19 @@
       "title": "Swiss Future Farm",
       "version": "1.1.0.0"
     },
+    "384003": {
+      "last_marker": "NEW",
+      "title": "AFK Cinematic",
+      "version": "1.0.0.0"
+    },
     "384224": {
       "last_marker": "",
       "title": "FK Machinery Accessories Pack",
+      "version": "1.0.0.0"
+    },
+    "384374": {
+      "last_marker": "NEW",
+      "title": "Configurable Spreading Width",
       "version": "1.0.0.0"
     },
     "384436": {
@@ -6471,6 +6574,11 @@
     "385037": {
       "last_marker": "",
       "title": "Pack Modulo Lizard",
+      "version": "1.0.0.0"
+    },
+    "385630": {
+      "last_marker": "NEW",
+      "title": "FLIEGL TRAILERS PACK",
       "version": "1.0.0.0"
     }
   }
