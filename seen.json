@@ -917,6 +917,7 @@
     "377134",
     "377138",
     "377150",
+    "377153",
     "377160",
     "377166",
     "377181",
@@ -1063,15 +1064,18 @@
     "379567",
     "379667",
     "379669",
+    "379717",
     "379732",
     "379807",
     "379810",
     "379811",
+    "379961",
     "379963",
     "379964",
     "379986",
     "379987",
     "379997",
+    "380010",
     "380027",
     "380087",
     "380142",
@@ -1112,6 +1116,7 @@
     "384374",
     "384436",
     "385037",
+    "385231",
     "385630"
   ],
   "mods": {
@@ -1170,7 +1175,7 @@
       "version": "1.5.0.0"
     },
     "305105": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Fruit Greenhouse",
       "version": "1.6.0.0"
     },
@@ -1702,7 +1707,7 @@
       "version": "1.1.0.0"
     },
     "322171": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Monoslope Cow Barn",
       "version": "1.0.0.3"
     },
@@ -1885,7 +1890,7 @@
       "version": "1.2.6.0"
     },
     "331434": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Owendale Michigan",
       "version": "2.0.0.4"
     },
@@ -1948,7 +1953,7 @@
       "version": "1.0.1.0"
     },
     "335225": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "KRONE ActiveMow Pack",
       "version": "2.0.0.1"
     },
@@ -2271,7 +2276,7 @@
       "version": "1.2.0.0"
     },
     "349449": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Carpathian Countryside",
       "version": "1.2.0.0"
     },
@@ -2330,7 +2335,7 @@
       "version": "1.0.0.1"
     },
     "351556": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Barn And Garage Pack",
       "version": "1.0.0.1"
     },
@@ -2513,7 +2518,7 @@
       "version": "1.1.0.0"
     },
     "356398": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Along The Kiel Canal",
       "version": "1.0.0.3"
     },
@@ -2552,7 +2557,7 @@
       "version": "1.0.0.6"
     },
     "357595": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Selendra Buildings Pack",
       "version": "1.0.0.2"
     },
@@ -2645,7 +2650,7 @@
       "version": "1.0.7.1"
     },
     "360138": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Amazone UX 5201 Super",
       "version": "1.2.0.0"
     },
@@ -2737,7 +2742,7 @@
       "version": "2.1.0.0"
     },
     "362175": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Rental Properties Pack",
       "version": "1.0.0.1"
     },
@@ -3076,7 +3081,7 @@
       "version": "1.0.0.0"
     },
     "368051": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "OLD SAWMILL - Woodchips Production",
       "version": "1.0.0.2"
     },
@@ -3135,7 +3140,7 @@
       "version": "1.1.0.0"
     },
     "368951": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Lizard TDM 24T",
       "version": "2.0.0.0"
     },
@@ -3697,7 +3702,7 @@
       "version": "1.0.0.2"
     },
     "372286": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Advanced Seeding Control",
       "version": "1.0.0.1"
     },
@@ -4082,7 +4087,7 @@
       "version": "1.0.0.0"
     },
     "373521": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Brantner Power Push 34090 Plus",
       "version": "1.0.0.1"
     },
@@ -4650,7 +4655,7 @@
       "version": "1.0.0.0"
     },
     "374837": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Same-Lamborghini-Hurlimann 150-190HP",
       "version": "1.1.0.0"
     },
@@ -4660,7 +4665,7 @@
       "version": "1.0.0.0"
     },
     "374868": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Steyr Profi CVT",
       "version": "1.0.0.1"
     },
@@ -5517,7 +5522,7 @@
       "version": "1.0.0.0"
     },
     "376913": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Weighbridge Tickets For Vehicle Scales",
       "version": "2.0.0.0"
     },
@@ -5542,9 +5547,9 @@
       "version": "1.0.0.1"
     },
     "376974": {
-      "last_marker": "",
+      "last_marker": "UPDATE",
       "title": "Golden Opportunities",
-      "version": "1.0.0.1"
+      "version": "1.2.0.0"
     },
     "376975": {
       "last_marker": "NEW",
@@ -5577,7 +5582,7 @@
       "version": "1.0.0.0"
     },
     "377108": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Kverneland DTX 300 AR",
       "version": "1.0.0.0"
     },
@@ -5599,6 +5604,11 @@
     "377150": {
       "last_marker": "",
       "title": "Eco Mode",
+      "version": "1.0.0.0"
+    },
+    "377153": {
+      "last_marker": "NEW",
+      "title": "Tenwinkel TW-B Pack",
       "version": "1.0.0.0"
     },
     "377160": {
@@ -5637,7 +5647,7 @@
       "version": "1.0.0.0"
     },
     "377259": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Platform Headertrailer",
       "version": "1.0.1.0"
     },
@@ -5682,12 +5692,12 @@
       "version": "1.0.0.0"
     },
     "377360": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Red Auto Storage Cow Barn",
       "version": "1.0.0.0"
     },
     "377370": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Field Extender",
       "version": "1.0.0.0"
     },
@@ -5732,7 +5742,7 @@
       "version": "1.0.0.0"
     },
     "377451": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Red Rustic Barns Pack",
       "version": "1.0.0.0"
     },
@@ -5757,7 +5767,7 @@
       "version": "1.0.0.0"
     },
     "377483": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Farming In Indiana Storage Pack",
       "version": "1.0.0.0"
     },
@@ -5917,7 +5927,7 @@
       "version": "1.0.0.0"
     },
     "377761": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Willow Creek-CA",
       "version": "1.0.0.0"
     },
@@ -6077,7 +6087,7 @@
       "version": "1.0.0.0"
     },
     "378386": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Volvo FH16 Trucks Pack",
       "version": "1.0.0.1"
     },
@@ -6142,7 +6152,7 @@
       "version": "1.0.0.0"
     },
     "378734": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Lizard 80s Trailer Pack",
       "version": "1.0.0.0"
     },
@@ -6237,7 +6247,7 @@
       "version": "1.0.0.0"
     },
     "379148": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Pig Barn Package Type L203",
       "version": "1.0.0.0"
     },
@@ -6267,12 +6277,12 @@
       "version": "1.0.0.0"
     },
     "379290": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Pöttinger NOVACAT V 10000 CF",
       "version": "1.0.0.0"
     },
     "379335": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Animal Products – Multiplayer Display Fix",
       "version": "1.0.0.0"
     },
@@ -6331,6 +6341,11 @@
       "title": "Lease Assist",
       "version": "1.0.0.0"
     },
+    "379717": {
+      "last_marker": "NEW",
+      "title": "Bale Autoload For Mixer Wagons",
+      "version": "1.0.0.0"
+    },
     "379732": {
       "last_marker": "NEW",
       "title": "Slurry Calendar",
@@ -6349,6 +6364,11 @@
     "379811": {
       "last_marker": "NEW",
       "title": "Lizard Small Trailer Pack",
+      "version": "1.0.0.0"
+    },
+    "379961": {
+      "last_marker": "NEW",
+      "title": "Reverse Tires",
       "version": "1.0.0.0"
     },
     "379963": {
@@ -6374,6 +6394,11 @@
     "379997": {
       "last_marker": "",
       "title": "Tank Containers",
+      "version": "1.0.0.0"
+    },
+    "380010": {
+      "last_marker": "NEW",
+      "title": "AIHelper - Target-Manager",
       "version": "1.0.0.0"
     },
     "380027": {
@@ -6432,7 +6457,7 @@
       "version": "1.0.0.0"
     },
     "380804": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Sapata",
       "version": "1.0.0.0"
     },
@@ -6452,7 +6477,7 @@
       "version": "1.0.0.0"
     },
     "381480": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Alpaca Barns",
       "version": "1.0.0.0"
     },
@@ -6492,7 +6517,7 @@
       "version": "1.0.0.0"
     },
     "382656": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Quick Traffic Reset",
       "version": "1.0.0.0"
     },
@@ -6512,12 +6537,12 @@
       "version": "1.0.0.0"
     },
     "383122": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Thievin Cobalt 240 97",
       "version": "1.0.0.0"
     },
     "383167": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Smooth Vehicle Lights",
       "version": "1.0.0.0"
     },
@@ -6547,7 +6572,7 @@
       "version": "1.0.0.0"
     },
     "383794": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Swiss Future Farm",
       "version": "1.1.0.0"
     },
@@ -6574,6 +6599,11 @@
     "385037": {
       "last_marker": "",
       "title": "Pack Modulo Lizard",
+      "version": "1.0.0.0"
+    },
+    "385231": {
+      "last_marker": "NEW",
+      "title": "Sod Farming Pack",
       "version": "1.0.0.0"
     },
     "385630": {
