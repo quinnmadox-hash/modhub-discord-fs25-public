@@ -965,6 +965,7 @@
     "377566",
     "377572",
     "377574",
+    "377575",
     "377578",
     "377581",
     "377582",
@@ -1019,6 +1020,7 @@
     "378444",
     "378494",
     "378555",
+    "378607",
     "378609",
     "378611",
     "378657",
@@ -1101,6 +1103,9 @@
     "382577",
     "382656",
     "382725",
+    "382785",
+    "382787",
+    "382849",
     "382885",
     "382907",
     "383122",
@@ -1114,6 +1119,7 @@
     "384003",
     "384224",
     "384374",
+    "384391",
     "384436",
     "385037",
     "385231",
@@ -5846,6 +5852,11 @@
       "title": "Liquid Storage Tanks",
       "version": "1.0.0.0"
     },
+    "377575": {
+      "last_marker": "NEW",
+      "title": "Witcombe Park Farm Buildings Pack",
+      "version": "1.0.0.0"
+    },
     "377578": {
       "last_marker": "",
       "title": "Garage Workshop",
@@ -6114,6 +6125,11 @@
     "378555": {
       "last_marker": "",
       "title": "Smart Storage Hub",
+      "version": "1.0.0.0"
+    },
+    "378607": {
+      "last_marker": "NEW",
+      "title": "PÖTTINGER Eurotop 881 A",
       "version": "1.0.0.0"
     },
     "378609": {
@@ -6526,6 +6542,21 @@
       "title": "Lizard 185/80 R14C Wheels",
       "version": "1.0.0.0"
     },
+    "382785": {
+      "last_marker": "NEW",
+      "title": "KRONE EasyCut F Pack",
+      "version": "1.0.0.0"
+    },
+    "382787": {
+      "last_marker": "NEW",
+      "title": "KRONE EasyCut B Pack",
+      "version": "1.0.0.0"
+    },
+    "382849": {
+      "last_marker": "NEW",
+      "title": "Individual Lift",
+      "version": "1.0.0.0"
+    },
     "382885": {
       "last_marker": "",
       "title": "Pack Modulo Bonnel",
@@ -6589,6 +6620,11 @@
     "384374": {
       "last_marker": "NEW",
       "title": "Configurable Spreading Width",
+      "version": "1.0.0.0"
+    },
+    "384391": {
+      "last_marker": "NEW",
+      "title": "Thievin Maral 210-230",
       "version": "1.0.0.0"
     },
     "384436": {
