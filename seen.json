@@ -914,6 +914,7 @@
     "377102",
     "377108",
     "377110",
+    "377124",
     "377134",
     "377138",
     "377150",
@@ -1084,6 +1085,7 @@
     "380245",
     "380260",
     "380286",
+    "380301",
     "380453",
     "380458",
     "380553",
@@ -1095,14 +1097,17 @@
     "381354",
     "381480",
     "381745",
+    "381784",
     "381875",
     "382226",
+    "382257",
     "382299",
     "382319",
     "382502",
     "382577",
     "382656",
     "382725",
+    "382726",
     "382785",
     "382787",
     "382849",
@@ -1117,13 +1122,22 @@
     "383481",
     "383794",
     "384003",
+    "384060",
+    "384140",
+    "384141",
+    "384209",
     "384224",
+    "384336",
     "384374",
     "384391",
+    "384420",
     "384436",
+    "384519",
+    "384618",
     "385037",
     "385231",
-    "385630"
+    "385630",
+    "386984"
   ],
   "mods": {
     "303268": {
@@ -5553,7 +5567,7 @@
       "version": "1.0.0.1"
     },
     "376974": {
-      "last_marker": "UPDATE",
+      "last_marker": "",
       "title": "Golden Opportunities",
       "version": "1.2.0.0"
     },
@@ -5597,6 +5611,11 @@
       "title": "Dynamic Load System",
       "version": "1.0.0.0"
     },
+    "377124": {
+      "last_marker": "NEW",
+      "title": "CLAAS Jaguar Series",
+      "version": "1.0.0.0"
+    },
     "377134": {
       "last_marker": "UPDATE",
       "title": "TENWINKEL B2500",
@@ -5613,7 +5632,7 @@
       "version": "1.0.0.0"
     },
     "377153": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Tenwinkel TW-B Pack",
       "version": "1.0.0.0"
     },
@@ -6358,7 +6377,7 @@
       "version": "1.0.0.0"
     },
     "379717": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Bale Autoload For Mixer Wagons",
       "version": "1.0.0.0"
     },
@@ -6383,7 +6402,7 @@
       "version": "1.0.0.0"
     },
     "379961": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Reverse Tires",
       "version": "1.0.0.0"
     },
@@ -6413,7 +6432,7 @@
       "version": "1.0.0.0"
     },
     "380010": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "AIHelper - Target-Manager",
       "version": "1.0.0.0"
     },
@@ -6445,6 +6464,11 @@
     "380286": {
       "last_marker": "",
       "title": "Real Clutch",
+      "version": "1.0.0.0"
+    },
+    "380301": {
+      "last_marker": "NEW",
+      "title": "Garden Hose",
       "version": "1.0.0.0"
     },
     "380453": {
@@ -6502,6 +6526,11 @@
       "title": "Modern House",
       "version": "1.0.0.0"
     },
+    "381784": {
+      "last_marker": "NEW",
+      "title": "Rabe Cultivation Pack",
+      "version": "1.0.0.0"
+    },
     "381875": {
       "last_marker": "",
       "title": "Niederbeck Map",
@@ -6510,6 +6539,11 @@
     "382226": {
       "last_marker": "",
       "title": "Thievin E300",
+      "version": "1.0.0.0"
+    },
+    "382257": {
+      "last_marker": "NEW",
+      "title": "Ranch House 01",
       "version": "1.0.0.0"
     },
     "382299": {
@@ -6540,6 +6574,11 @@
     "382725": {
       "last_marker": "",
       "title": "Lizard 185/80 R14C Wheels",
+      "version": "1.0.0.0"
+    },
+    "382726": {
+      "last_marker": "NEW",
+      "title": "STEMA TRIUS SHDK 35",
       "version": "1.0.0.0"
     },
     "382785": {
@@ -6612,9 +6651,34 @@
       "title": "AFK Cinematic",
       "version": "1.0.0.0"
     },
+    "384060": {
+      "last_marker": "NEW",
+      "title": "Case IH Puma Custom",
+      "version": "1.0.0.0"
+    },
+    "384140": {
+      "last_marker": "NEW",
+      "title": "Sfoggia AIR 3 And FHS",
+      "version": "1.0.0.0"
+    },
+    "384141": {
+      "last_marker": "NEW",
+      "title": "Fiat Serie 44",
+      "version": "1.0.0.0"
+    },
+    "384209": {
+      "last_marker": "NEW",
+      "title": "Universal 445DTC",
+      "version": "1.0.0.0"
+    },
     "384224": {
       "last_marker": "",
       "title": "FK Machinery Accessories Pack",
+      "version": "1.0.0.0"
+    },
+    "384336": {
+      "last_marker": "NEW",
+      "title": "Merlo E Worker Pro-Version",
       "version": "1.0.0.0"
     },
     "384374": {
@@ -6627,9 +6691,24 @@
       "title": "Thievin Maral 210-230",
       "version": "1.0.0.0"
     },
+    "384420": {
+      "last_marker": "NEW",
+      "title": "Potato And Beet Pack",
+      "version": "1.0.0.0"
+    },
     "384436": {
       "last_marker": "",
       "title": "Rydwan EURO A-750",
+      "version": "1.0.0.0"
+    },
+    "384519": {
+      "last_marker": "NEW",
+      "title": "Christmas Lights Pack",
+      "version": "1.0.0.0"
+    },
+    "384618": {
+      "last_marker": "NEW",
+      "title": "Holmer Terra Variant Pack",
       "version": "1.0.0.0"
     },
     "385037": {
@@ -6638,13 +6717,18 @@
       "version": "1.0.0.0"
     },
     "385231": {
-      "last_marker": "NEW",
+      "last_marker": "",
       "title": "Sod Farming Pack",
       "version": "1.0.0.0"
     },
     "385630": {
       "last_marker": "",
       "title": "FLIEGL TRAILERS PACK",
+      "version": "1.0.0.0"
+    },
+    "386984": {
+      "last_marker": "NEW",
+      "title": "UNIFOREST UNIBOX",
       "version": "1.0.0.0"
     }
   }
