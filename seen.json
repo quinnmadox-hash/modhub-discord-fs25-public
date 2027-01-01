@@ -257,6 +257,7 @@
     "351941",
     "352048",
     "352087",
+    "352148",
     "352377",
     "352682",
     "352971",
@@ -799,6 +800,7 @@
     "375680",
     "375708",
     "375721",
+    "375732",
     "375739",
     "375742",
     "375780",
@@ -914,6 +916,7 @@
     "377102",
     "377108",
     "377110",
+    "377123",
     "377124",
     "377134",
     "377138",
@@ -1058,6 +1061,7 @@
     "379335",
     "379372",
     "379376",
+    "379384",
     "379408",
     "379492",
     "379494",
@@ -1088,13 +1092,16 @@
     "380301",
     "380453",
     "380458",
+    "380496",
     "380553",
     "380567",
     "380586",
     "380804",
     "380824",
+    "380963",
     "381195",
     "381354",
+    "381406",
     "381480",
     "381745",
     "381784",
@@ -1135,6 +1142,7 @@
     "384519",
     "384618",
     "385037",
+    "385142",
     "385231",
     "385630",
     "386984"
@@ -2387,6 +2395,11 @@
       "last_marker": "UPDATE",
       "title": "Adjust Production Points",
       "version": "1.0.0.1"
+    },
+    "352148": {
+      "last_marker": "UPDATE",
+      "title": "Massey Ferguson 9S Patriotic",
+      "version": "3.0.0.0"
     },
     "352377": {
       "last_marker": "UPDATE",
@@ -5038,6 +5051,11 @@
       "title": "Disaster Control",
       "version": "1.0.0.0"
     },
+    "375732": {
+      "last_marker": "NEW",
+      "title": "MONA Solara",
+      "version": "1.0.0.0"
+    },
     "375739": {
       "last_marker": "",
       "title": "Supreme Autoload",
@@ -5104,9 +5122,9 @@
       "version": "1.0.0.0"
     },
     "375950": {
-      "last_marker": "",
+      "last_marker": "UPDATE",
       "title": "Fermenter Dryer And TMR Mixer",
-      "version": "1.0.0.0"
+      "version": "1.0.0.1"
     },
     "375968": {
       "last_marker": "NEW",
@@ -5609,6 +5627,11 @@
     "377110": {
       "last_marker": "",
       "title": "Dynamic Load System",
+      "version": "1.0.0.0"
+    },
+    "377123": {
+      "last_marker": "NEW",
+      "title": "CLAAS Jaguar TT Series",
       "version": "1.0.0.0"
     },
     "377124": {
@@ -6331,6 +6354,11 @@
       "title": "Garage With Cows",
       "version": "1.0.0.0"
     },
+    "379384": {
+      "last_marker": "NEW",
+      "title": "Time Based Production Values",
+      "version": "1.0.0.0"
+    },
     "379408": {
       "last_marker": "",
       "title": "Crosetto NL14",
@@ -6481,6 +6509,11 @@
       "title": "Krampe TWK 20 Herkules",
       "version": "1.0.0.0"
     },
+    "380496": {
+      "last_marker": "NEW",
+      "title": "Pumpable Slurry Extension Pack",
+      "version": "1.0.0.0"
+    },
     "380553": {
       "last_marker": "",
       "title": "Krone EasyWrap 150",
@@ -6506,6 +6539,11 @@
       "title": "Fence Pack",
       "version": "1.0.0.0"
     },
+    "380963": {
+      "last_marker": "NEW",
+      "title": "Case IH 3400 Series Corn Headers",
+      "version": "1.0.0.0"
+    },
     "381195": {
       "last_marker": "",
       "title": "Small Sheep Barn With Manure Production",
@@ -6514,6 +6552,11 @@
     "381354": {
       "last_marker": "",
       "title": "Direct Select",
+      "version": "1.0.0.0"
+    },
+    "381406": {
+      "last_marker": "NEW",
+      "title": "Realistic Air Brake System",
       "version": "1.0.0.0"
     },
     "381480": {
@@ -6714,6 +6757,11 @@
     "385037": {
       "last_marker": "",
       "title": "Pack Modulo Lizard",
+      "version": "1.0.0.0"
+    },
+    "385142": {
+      "last_marker": "NEW",
+      "title": "Sugar Beet Cutters",
       "version": "1.0.0.0"
     },
     "385231": {
